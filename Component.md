@@ -1,12 +1,12 @@
 
-[전체 컴포넌트](https://github.com/vtw-developers/nwTrSystem/tree/main/front/src/components)
+[전체 컴포넌트](https://github.com/jin-kyu-kim/newTrSystem/tree/main/front/src/components)
 
 # 복합컴포넌트 
 
-+ [복합컴포넌트](https://github.com/vtw-developers/nwTrSystem/tree/main/front/src/components/composite)
-  + [프로젝트 조회 복합컴포넌트_SearchPrjctSet.js](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/components/composite/SearchPrjctSet.js)
++ [복합컴포넌트](https://github.com/jin-kyu-kim/newTrSystem/tree/main/front/src/components/composite)
+  + [프로젝트 조회 복합컴포넌트_SearchPrjctSet.js](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/composite/SearchPrjctSet.js)
     
-      ![image](https://github.com/vtw-developers/nwTrSystem/assets/150107741/9e2185cb-bfa4-4d9a-9eda-1a9e6a344d4a)
+      ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/9e2185cb-bfa4-4d9a-9eda-1a9e6a344d4a)
       프로젝트를 조회하는데 공통적으로 사용되는 조회Set 이다. 
   
       Props - (callback , props, popup)
@@ -15,22 +15,22 @@
       * popup(map) :(option)팝업이 존재할 때만 사용한다. 팝업의 속성 등을 정리한다. 
 
 
-      [JSON활용 파라미터 설정 예시](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/pages/project/manage/ProjectListJson.json)
+      [JSON활용 파라미터 설정 예시](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/pages/project/manage/ProjectListJson.json)
       [props  - searchParams / popup - popup ]
 # 단일컴포넌트
 
-+ [단일컴포넌트](https://github.com/vtw-developers/nwTrSystem/tree/main/front/src/components/unit)
++ [단일컴포넌트](https://github.com/jin-kyu-kim/newTrSystem/tree/main/front/src/components/unit)
 ## INPUT컴포넌트
 
-  + [프로젝트자동조회_AutoCompleteProject](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/components/unit/AutoCompleteProject.js)   
-    ![image](https://github.com/vtw-developers/nwTrSystem/assets/150107741/20f7d10d-5c44-476b-a143-ef123a6a5742)
+  + [프로젝트자동조회_AutoCompleteProject](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/AutoCompleteProject.js)   
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/20f7d10d-5c44-476b-a143-ef123a6a5742)
     프로젝트명을 통한 자동완성을 기능을 하는 컴포넌트
 
     Props - ({placeHolderText, onValueChange})
       * placeHolderText: placeHolder로 넣고싶은 String
       * onValueChange: 값이 변경됐을때 실행하는 함수
-  + [콤보박스_CustomComboBox](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/components/unit/CustomComboBox.js)
-    ![image](https://github.com/vtw-developers/nwTrSystem/assets/150107741/9d6042d1-64c3-4ce2-907e-98ae1877512b)
+  + [콤보박스_CustomComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomComboBox.js)
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/9d6042d1-64c3-4ce2-907e-98ae1877512b)
 
     코드값을 물고있어서 CODE_VALUE 쌍으로 이루어져 값 선택시 VALUE를 RETURN해주는 컴포넌트 
 
@@ -40,8 +40,8 @@
       * placeholder(String): placeholder값
       * readOnly(boolean):readOnly 여부
 
-  + [날짜기한선택_CustomDateRangeBox](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
-    ![image](https://github.com/vtw-developers/nwTrSystem/assets/150107741/287df0d5-cde5-4e2d-a39f-4252922a72d9)
+  + [날짜기한선택_CustomDateRangeBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/287df0d5-cde5-4e2d-a39f-4252922a72d9)
 
     날짜의 시작일자와 종료일자를 return해주는 컴포넌트 
 
@@ -49,8 +49,8 @@
       * onStartDateChange(function): 시작일자 선택시 호출될 함수 
       * onEndDateChange (function): 종료일자 선택시 호출될 함수 
 
-  + [라벨_입력:UI_SET_CustomLabelValue](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
-    ![image](https://github.com/vtw-developers/nwTrSystem/assets/150107741/81d60e5f-75ed-43bf-809f-5f143f2e4741)
+  + [라벨_입력:UI_SET_CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/81d60e5f-75ed-43bf-809f-5f143f2e4741)
 
     라벨과 다양한 입력폼을 하나의 SET으로 묶어놓은 컴포넌트 
 
@@ -62,8 +62,8 @@
 
 ## 테이블 컴포넌트
 
-+ [기본테이블_CustomTable](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/components/unit/CustomTable.js)
-    ![image](https://github.com/vtw-developers/nwTrSystem/assets/150107741/6d5e2c7d-a825-484d-9014-93e67c24b295)
++ [기본테이블_CustomTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomTable.js)
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/6d5e2c7d-a825-484d-9014-93e67c24b295)
 
     기본적으로 사용하는 그리드 형태의 테이블
 
@@ -77,8 +77,8 @@
       * summary(boolean): 데이터 통계성의 여부
       * summaryColumn(Array): 데이터 통계성를 낼 대상 컬럼 명의 배열
 
-+ [행추가테이블_CustomAddTable](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/components/unit/CustomAddTable.js)
-    ![image](https://github.com/vtw-developers/nwTrSystem/assets/150107741/d36b3dfd-58be-4377-8518-d6cbe1772c0c)
++ [행추가테이블_CustomAddTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomAddTable.js)
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/d36b3dfd-58be-4377-8518-d6cbe1772c0c)
 
     행을 한줄씩 추가하며 작업하는 테이블 
 
@@ -89,8 +89,8 @@
       * onRowDblClick(function):테이블을 더블 클릭 했을때 발생시킬 함수
       * pagerVisible(boolean): 페이징 처리를 할지안할지 여부
 
-+ [원가성테이블_CustomCostTable](https://github.com/vtw-developers/nwTrSystem/blob/main/front/src/components/unit/CustomCostTable.js)
-    ![image](https://github.com/vtw-developers/nwTrSystem/assets/150107741/c7eb33ac-93a2-4928-b310-2f3147a6abf8)
++ [원가성테이블_CustomCostTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomCostTable.js)
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/c7eb33ac-93a2-4928-b310-2f3147a6abf8)
 
     행을 한줄씩 추가하며 필요한 월의 수만큼 표를 그려주는 테이블 
 
