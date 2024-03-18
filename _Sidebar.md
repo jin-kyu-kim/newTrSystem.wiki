@@ -1,5 +1,5 @@
 ### [HOME](https://github.com/jin-kyu-kim/newTrSystem/wiki)
-### [기본 스펙 설명 및 개요]()
+### [기본 스펙 설명 및 개요](https://github.com/jin-kyu-kim/newTrSystem/wiki/%EA%B8%B0%EB%B3%B8%EC%8A%A4%ED%8E%99-%EC%84%A4%EB%AA%85)
 
 ### [개발 방법]()
 * [디렉토리 구조 FRONT-END]()
