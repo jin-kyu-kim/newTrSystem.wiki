@@ -2,7 +2,7 @@
 ### [기본 스펙 설명 및 개요](https://github.com/jin-kyu-kim/newTrSystem/wiki/%EA%B8%B0%EB%B3%B8%EC%8A%A4%ED%8E%99-%EC%84%A4%EB%AA%85)
 
 ### [개발 방법](https://github.com/jin-kyu-kim/newTrSystem/wiki/%EA%B0%9C%EB%B0%9C%EB%B0%A9%EB%B2%95)
-* [디렉토리 구조 FRONT-END]()
+* [디렉토리 구조 FRONT-END](https://github.com/jin-kyu-kim/newTrSystem/wiki/%EA%B0%9C%EB%B0%9C%EB%B0%A9%EB%B2%95#front-end)
 * [디렉토리 구조 BACK-END]()
 * [Back-End 공통 메서드 사용방법]()
 * [Front-End 공통 컴포넌트]()
