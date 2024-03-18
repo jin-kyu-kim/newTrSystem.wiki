@@ -11,4 +11,4 @@
 
 ### [Component - FRONT-END(REACT) 에서 사용될 공통 컴포넌트에 대한 설명](https://github.com/jin-kyu-kim/newTrSystem/wiki/Component)
 - [Composite](https://github.com/jin-kyu-kim/newTrSystem/wiki/Component#%EB%B3%B5%ED%95%A9%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
-- [Unit](https://github.com/jin-kyu-kim/newTrSystem/wiki/Unit)
+- [Unit](https://github.com/jin-kyu-kim/newTrSystem/wiki/Component#%EB%8B%A8%EC%9D%BC%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
