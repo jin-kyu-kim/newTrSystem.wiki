@@ -10,5 +10,5 @@
 ### 개발 방법 - TR을 개발시에 알고 있어야 할 기본적인 디렉토리 및 가이드
 
 ### [Component - FRONT-END(REACT) 에서 사용될 공통 컴포넌트에 대한 설명](https://github.com/jin-kyu-kim/newTrSystem/wiki/Component)
-- Composite
-- Unit
+- [Composite](https://github.com/jin-kyu-kim/newTrSystem/wiki/Component#%EB%8B%A8%EC%9D%BC%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
+- [Unit](https://github.com/jin-kyu-kim/newTrSystem/wiki/Unit)
