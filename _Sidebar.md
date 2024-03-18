@@ -4,7 +4,7 @@
 ### [개발 방법](https://github.com/jin-kyu-kim/newTrSystem/wiki/%EA%B0%9C%EB%B0%9C%EB%B0%A9%EB%B2%95)
 * [디렉토리 구조 FRONT-END](https://github.com/jin-kyu-kim/newTrSystem/wiki/%EA%B0%9C%EB%B0%9C%EB%B0%A9%EB%B2%95#front-end)
 * [디렉토리 구조 BACK-END](https://github.com/jin-kyu-kim/newTrSystem/wiki/%EA%B0%9C%EB%B0%9C%EB%B0%A9%EB%B2%95#back-end---spring-boot)
-* [Back-End 공통 메서드 사용방법]()
+* [Back-End 공통 메서드 사용방법](https://github.com/jin-kyu-kim/newTrSystem/wiki/%EA%B0%9C%EB%B0%9C%EB%B0%A9%EB%B2%95#back-end-%EA%B3%B5%ED%86%B5-%EA%B0%80%EC%9D%B4%EB%93%9C)
 * [Front-End 공통 컴포넌트]()
 ### [Component]()
 * [복합 컴포넌트]()
