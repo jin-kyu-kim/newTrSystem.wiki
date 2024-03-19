@@ -95,16 +95,21 @@
       * summaryColumn(Array): 데이터 통계성를 낼 대상 컬럼 명의 배열
 
 + [행추가테이블_CustomAddTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomAddTable.js)
-    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/d36b3dfd-58be-4377-8518-d6cbe1772c0c)
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/1a43dcb0-6847-4998-8650-b9d13ec98c05)
+    Datagrid에 버튼 클릭으로 행을 추가하여 내용을 작성할 수 있는 컴포넌트 
+    Props - ({ columns, values, pagerVisible, prjctId, json, bgtMngOdrTobe, cdValues })
+     * columns : Datagrid의 Column 컴포넌트를 설정하는 값
+     ![CustomAddTable Prop columns](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/25583ba9-4d4e-45c9-aa20-906caa9213ad)
+     * values : 부모 창에서 받아오는 데이터
+     ![CustomAddTable Prop Values](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/f4d63e84-0a52-4e1e-9eaf-616f1fce5fe0)
+     * pagerVisible : 페이징 컨트롤을 화면 표시 여부를 설정하는 Boolean 값
+     * prjctId : 작업하려는 프로젝트의 ID 값
+     * json : 사용하려는 속성 값들을 담고 있는 Json 파일을 import 한 값
+     * bgtMngOdrTobe : 작업 중인 프로젝트에 승인 요청 중인 내역이 있는지 확인을 위해 파라미터로 넘기는 차수
+     * cdValues : 코드값을 사용하는 combo 타입 Column에 표기할 코드값의 명칭 데이터
+     ![CustomAddTable 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/a3bf98a7-24a2-458b-b17d-6252cea28b5d)
+     ![CustomAddTable 3](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/73d69bfe-9b68-44ba-b1cc-0e6ce4fa3bc8)
 
-    행을 한줄씩 추가하며 작업하는 테이블 
-
-    Props - ({ keyColumn, columns, values, onRowDblClick, pagerVisible, prjctId })
-      * keyColumn(String): 테이블의 기준이되는 컬럼 명
-      * columns(Array): 테이블의 헤더에 들어갈 컬럼항목의 이름 배열
-      * values(Array): 테이블 표출 데이터
-      * onRowDblClick(function):테이블을 더블 클릭 했을때 발생시킬 함수
-      * pagerVisible(boolean): 페이징 처리를 할지안할지 여부
 
 + [원가성테이블_CustomCostTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomCostTable.js)
     ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/c7eb33ac-93a2-4928-b310-2f3147a6abf8)
