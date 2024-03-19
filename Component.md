@@ -66,16 +66,23 @@
       * onStartDateChange(function): 시작일자 선택시 호출될 함수 
       * onEndDateChange (function): 종료일자 선택시 호출될 함수 
 
-  + [라벨_입력:UI_SET_CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
-    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/81d60e5f-75ed-43bf-809f-5f143f2e4741)
+  + [라벨_입력폼 CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomLabelValue.js)
+  
+    <img width="622" alt="CustomLabelValue" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6f8f0f43-8fb1-4429-83bb-0c353fdde6dd">
 
-    라벨과 다양한 입력폼을 하나의 SET으로 묶어놓은 컴포넌트 
-
-    Props - ({props, onSelect, value, readOnly})
-      * props(map): type-데이터항목, props.name-항목명, props.required-필수여부
-      * onSelect(function): 선택 후 발생할 함수  
-      * value(String): 변경되는 입력컴포넌트의 값
-      * readOnly(boolean):readOnly 여부
+    라벨과 입력 폼을 하나의 SET으로 묶어놓은 컴포넌트
+    Props – ({props, onSelect, value, readOnly})
+    - Props(map)
+      - type: 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
+      - name: 입력폼 구분자로 key 값으로 사용
+      - label: 입력폼 구분자로 화면에 표출되는 값으로 사용
+      - required: true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
+      - placeholder: 데이터가 없을 때 입력창에 표출될 텍스트
+      - param: ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
+    - onSelect(function): 입력폼 값을 선택/입력 후 발생할 함수
+    - value(String): 변경되는 입력컴포넌트의 값
+    - readOnly(Boolean): readOnly 여부를 true/false로 지정
+    ![CustomLabelValue 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/24391596-2da3-4c88-9304-9aabbd79933e)
 
   + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
     ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
