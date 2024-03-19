@@ -166,18 +166,26 @@
 + [기본테이블_CustomTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomTable.js)
     ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/6d5e2c7d-a825-484d-9014-93e67c24b295)
 
-    기본적으로 사용하는 그리드 형태의 테이블
+    그리드 형식의 기본 조회용 테이블
 
-    Props - ({ keyColumn, columns, values, onRowDblClick, paging, pageSize,  summary, summaryColumn})
-      * keyColumn(String): 테이블의 기준이되는 컬럼 명
-      * columns(Array): 테이블의 헤더에 들어갈 컬럼항목의 이름 배열
-      * values(Array): 테이블 표출 데이터
-      * onRowDblClick(function):테이블을 더블 클릭 했을때 발생시킬 함수
-      * paging(boolean): 페이징 처리를 할지안할지 여부
-      * pageSize(int): 페이징이 TRUE일 경우 페이지 크기
-      * summary(boolean): 데이터 통계성의 여부
-      * summaryColumn(Array): 데이터 통계성를 낼 대상 컬럼 명의 배열
+    Props – ({keyColumn, pageSize, columns, values, onRowDblClick, paging, summary, summaryColumn, onClick, wordWrap, onRowClick})
+    - keyColumn(String): 테이블의 기준이 되는 컬럼명(Key값)
+    - pageSize(int): 페이징 시 테이지 로우 수
+    - columns(array): 테이블 헤더에 해당하는 컬럼항목들 배열
+    - values(array): DataGrid 테이블애 표출되는 값
+    - onRowDblClick(function): 테이블 row 더블 클릭 시 호출되는 함수
+    - paging(booblean): 페이징 여부
+    - summary(Boolean): 데이터 통계성 사용 여부
+    - summaryColumn(array): 데이터 통계성을 낼 컬럼항목들 배열
+    - onClick(function): 버튼 랜더링으로 생성된 버튼을 클릭 시 호출되는 함수
+    - wordWrap(function): DataGrid의 wordWrapEnabled 속성(컬럼의 Width보다 데이터가 길 경우 자동으로 줄바꿈) 사용 여부
+    - onRowClick(function) 테이블 row 클릭 시 호출되는 함수:
 
++ [기본테이블_CustombudgetTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustombudgetTable.js)
+    가로로 생성되는 형식의 조회용 테이블
+    Props – ({header, column})
+   - header(array): 테이블의 헤더에 해당하는 컬럼
+   - column: DataGrid 화면에 표출되는 값
 + [행추가테이블_CustomAddTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomAddTable.js)
     ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/1a43dcb0-6847-4998-8650-b9d13ec98c05)
     Datagrid에 버튼 클릭으로 행을 추가하여 내용을 작성할 수 있는 컴포넌트 
