@@ -22,13 +22,18 @@
 + [단일컴포넌트](https://github.com/jin-kyu-kim/newTrSystem/tree/main/front/src/components/unit)
 ## INPUT컴포넌트
 
-  + [프로젝트자동조회_AutoCompleteProject](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/AutoCompleteProject.js)   
-    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/20f7d10d-5c44-476b-a143-ef123a6a5742)
-    프로젝트명을 통한 자동완성을 기능을 하는 컴포넌트
+
+  + [프로젝트자동조회_AutoCompleteProject](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/AutoCompleteProject.js)
+    ![AutoCompleteProject](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/70cc1cfd-e80c-48b4-b952-f92e8ad8db55)   
+    길고 복잡한 프로젝트명을 키워드만 입력해도 검색할 수 있도록 자동완성 기능을 제공하는 컴포넌트
 
     Props - ({placeHolderText, onValueChange})
-      * placeHolderText: placeHolder로 넣고싶은 String
-      * onValueChange: 값이 변경됐을때 실행하는 함수
+      * placeHolderText: selectbox의 placeholder로 넣고 싶은 String 값
+      ![AutoCompleteProject Prop placeHolderText](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/9e6a7f6b-a971-41a8-9904-c3714198c27b)
+
+      * onValueChange: selectbox에 입력하는 값이 변경될 때 실행되는 함수
+      ![AutoCompleteProject Prop onValueChange](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/d5ccf372-bb5f-4374-9b2f-ed6edb910444)
+
   + [콤보박스_CustomComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomComboBox.js)
     ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/9d6042d1-64c3-4ce2-907e-98ae1877512b)
 
