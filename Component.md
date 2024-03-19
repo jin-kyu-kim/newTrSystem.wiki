@@ -187,14 +187,19 @@
 
 
 + [원가성테이블_CustomCostTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomCostTable.js)
-    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/c7eb33ac-93a2-4928-b310-2f3147a6abf8)
+    ![CustomCostTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/a8989482-ccba-40be-9bb0-b9a94086d145)
 
     그리드 오른쪽 하단의 행 추가 버튼을 눌러 행을 한줄씩 추가하며, 필요한 월의 수만큼 유동적으로 컬럼을 그려주는 테이블
     Props – ({columns, values, json, ctrtYmd, stbleEndYmd, prjctId, bgtMngOdrTobe,})
 
     - columns : Datagrid의 고정 컬럼에 대한 정보
+    ![CustomCostTable Prop columns](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/f8291fe1-2f6e-4e53-9947-87c91ce81364)
+    ![CustomCostTable Prop columns2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/be39afc9-d6af-41bb-9fa6-fd4f98ab8a13)
     - values : Datagrid에 들어갈 정보 array-object \[{}\] 데이터가 온다.
+    ![CustomCostTable Prop values](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/46c3179e-28d5-4095-8002-dd0fe1d7c15f)
     - json : 호출하는 부모창쪽의 json정보 테이블 및 팝업에 대한 정보가 들어있다.
+    ![CustomCostTable Prop json](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/fbd23aba-a291-44ec-b4ea-82bd761f2c95)
+    ![CustomCostTable Prop json 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/5ca04777-73cc-49d9-a766-910a17320153)
     - ctrtYmd : 사업시작일자 ex)“2024-01-11” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
     - stbleEndYmd : 경비사용종료일자 ex)”2024-05-12” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
     - prjctId : 해당 프로젝트의 id값 string
