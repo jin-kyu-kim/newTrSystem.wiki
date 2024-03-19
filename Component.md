@@ -89,29 +89,51 @@
 
   + [월별 달력_Calendar](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.js)
     ![Calendar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/34e2b22f-a43a-4e81-9e6f-acc44f90ae15)
+    화면에 표현할 데이터를 전달받아 달력의 형태로 표현한다.
     Props – ({values, headerToolbar, initialView, initCssValue, searchEvent})
-    * Values[] : 화면에 표현될 json 데이터
-    * (Values[]하위 )[title : calandar안에 표현될 데이터, 
-        date : 데이터를 표현하고싶은 일자(YYYYMMDD)]
-    * headerToolbar[] : 헤더에 표현될 버튼 리스트 
-    * (headerToolbar 하위) 항목 : [left, center, right] : [prevYear, nextYear, title, prev, next
+
+- Values\[\] : 화면에 표현될 json 데이터
+  - \[title : calandar안에 표현될 데이터,  
+        date : 데이터를 표현하고싶은 일자(YYYYMMDD)\]
+- headerToolbar\[\] : 헤더에 표현될 버튼 리스트
+  - 항목 : \[left, center, right\] : \[prevYear, nextYear, title, prev, next\] 
+    * (headerToolbar 하위) 항목 : [left, center, right] : [prevYear, nextYear, title, prev, next]
+    ![Calendar prop headerToolbar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/49f134ac-7574-4025-a446-5ab2bce1f923)
+- initialView\[\] : 화면 최초 로드 시 보여질 calendar 유형  
+    (리스트, 일별, 주별, 월별)
+- initCssValue(string) : FullCalendar css 변경 희망 시 해당 컴포넌트를 묶을  
+    &lt;div&gt; 태그의 className 해당값 설정 후 css 파일에 원하는 코드 추가필요 [참조](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.css)
+- searchEvent\[\] : 이동하고 싶은 년월
+  - 필수항목 : searchDate(MM), searchYear(YYYY)
 
   + [부서/이름/직급조회_CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomEmpComboBox.js)
     ![CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/98229702-9b45-4be6-9b1c-af1476328bb8)
+    부서_이름_직급의 순서로 직원목록을 조회한다.
     Props – ({value, readOnly, onValueChange, useEventBoolean, showClearButton})
-     * values : 화면에 표현될 데이터 현재는 valueExpr="empId" 으로 고정되어 있음으로 value도 empId만 적용가능함.
-     * readOnly(Boolean) : readOnly 적용여부
-     * onValueChange : 값이 변경될 때 발생하는 함수
-     * return(onValueChange  하위) : 선택값이 있으면 선택값으로 리턴하며, 초기화버튼 사용 시 빈 값 전달
+- Values : 화면에 표현될 데이터 현재는 valueExpr="empId" 으로 고정되어  
+    있음으로 value도 empId만 적용가능함.
+- readOnly(Boolean) : readOnly 적용여부
+- onValueChange : 값이 변경될 때 발생하는 함수
+  - return : 선택값이 있으면 선택값으로 리턴하며, 초기화버튼 사용 시  
+        빈 값 전달
      ![CustomEmpComboBox prop onValueChange return](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/39b6b831-7492-45c6-b514-306fcbfce714)
-     * useEventBoolean(Boolean): onValueChange 함수 실행여부
-     * showClearButton(Boolean) : 초기화버튼 사용여부
+- useEventBoolean(Boolean): onValueChange 함수 실행여부
+- showClearButton(Boolean) : 초기화버튼 사용여부
 
    + [스케줄러(회의실)_CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomScheduler.js) 
      ![CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/a4a4eed1-2c09-49ea-b123-927b12a337c6)
+     일정을 스케줄의 형태로 관리한.
      Props – ({mtgRoomList, mtgRoomRsvtAtdrnList, mtgCodeList, empList})
-     - [mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합 배열로 통합 해야함.
-     
+     \* \[mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList\] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합배열으로 통합 해야함.
+     - mtgRoomList \[\] : 일정표현에 사용될 데이터
+       - \[text: 일정표시내용,  
+        startDate : 일정 시작일자,  
+        endDate : 일정 종료일자\]
+    ![CustomScheduler Prop mtgRoomList](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a624632-99a3-4613-b71c-178aa58fb54a)
+   - mtgRoomRsvtAtdrnList \[\] : 상세입력화면 표현에 사용될 회의참석자 데이터
+   - mtgCodeList \[\] : 상세입력화면 표현에 사용될 회의실코드 데이터
+   - empList \[\] : 상세입력화면 표현에 사용될 직원목록 데이터
+
 ## 테이블 컴포넌트
 
 + [기본테이블_CustomTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomTable.js)
