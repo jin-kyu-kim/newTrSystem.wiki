@@ -5,8 +5,7 @@
 
 + [복합컴포넌트](https://github.com/jin-kyu-kim/newTrSystem/tree/main/front/src/components/composite)
   + [프로젝트 조회 복합컴포넌트_SearchPrjctSet.js](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/composite/SearchPrjctSet.js)
-    
-      ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/9e2185cb-bfa4-4d9a-9eda-1a9e6a344d4a)
+   
       프로젝트를 조회하는데 공통적으로 사용되는 조회Set 이다. 
   
       Props - (callback , props, popup)
