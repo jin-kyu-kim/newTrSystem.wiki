@@ -28,11 +28,23 @@
     길고 복잡한 프로젝트명을 키워드만 입력해도 검색할 수 있도록 자동완성 기능을 제공하는 컴포넌트
 
     Props - ({placeHolderText, onValueChange})
-      * placeHolderText: selectbox의 placeholder로 넣고 싶은 String 값
+      * placeHolderText : selectbox의 placeholder로 넣고 싶은 String 값
       ![AutoCompleteProject Prop placeHolderText](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/9e6a7f6b-a971-41a8-9904-c3714198c27b)
 
-      * onValueChange: selectbox에 입력하는 값이 변경될 때 실행되는 함수
+      * onValueChange : selectbox에 입력하는 값이 변경될 때 실행되는 함수
       ![AutoCompleteProject Prop onValueChange](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/d5ccf372-bb5f-4374-9b2f-ed6edb910444)
+
+  + [직원명자동조회_AutoCompleteName](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/AutoCompleteName.js)
+    직원을 빠르게 검색할 수 있는 자도오안성 기능을 제공하는 컴포넌트 
+    ![AutoCompleteName](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/def2d161-03fa-4b28-ba08-2252c6b1b4e6)
+
+    Props - ({ placeholderText, onValueChange, readOnlyValue, value }) 
+    * placeholderText : selectbox의 placeholder로 넣고 싶은 String 값
+    ![AutoCompleteName Prop placeholderText](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/42a14e77-61f6-4e90-a19d-861c055da00a)
+    * onValueChange : selectbox에 입력하는 값이 변경될 때 실행되는 함수
+    ![AutoCompleteName Prop onValueChange](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4409e6e2-82ed-46fc-86c4-d5678c8680fd)
+    * readOnlyValue : 사용자가 값을 선택할 수 없는 읽기 전용 모드를 설정하는 Boolean 값
+    * value : selectbox의 초기값 설정 및 사용자가 선택 및 입력한 값 변경 시 value 업데이트
 
   + [콤보박스_CustomComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomComboBox.js)
     ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/9d6042d1-64c3-4ce2-907e-98ae1877512b)
