@@ -40,6 +40,7 @@
 ## INPUT컴포넌트
 
   + [프로젝트자동조회_AutoCompleteProject](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/AutoCompleteProject.js)
+  
     ![AutoCompleteProject](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/70cc1cfd-e80c-48b4-b952-f92e8ad8db55)
 
     길고 복잡한 프로젝트명을 키워드만 입력해도 검색할 수 있도록 자동완성 기능을 제공하는 컴포넌트
@@ -297,7 +298,7 @@
   ![CustomHorizontalTable Headers](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4a765fe2-1865-4020-b2b9-c52d985f08e3)
 
   - Column : 해당 해더에 대한 데이터의 정보를 담는다. object구조 { }
-  
+
   ![CustomHorizontalTable column](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e6ec5959-62c4-41f6-8630-ccd74c4f2b85)
 
 ## 버튼컴포넌트
