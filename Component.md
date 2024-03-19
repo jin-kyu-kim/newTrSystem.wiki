@@ -47,36 +47,45 @@
     * value : selectbox의 초기값 설정 및 사용자가 선택 및 입력한 값 변경 시 value 업데이트
 
   + [콤보박스_CustomComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomComboBox.js)
-    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/9d6042d1-64c3-4ce2-907e-98ae1877512b)
+    <img width="137" alt="CustomComboBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a163935-e4ae-4838-ac3e-27195bf700e8">
 
-    코드값을 물고있어서 CODE_VALUE 쌍으로 이루어져 값 선택시 VALUE를 RETURN해주는 컴포넌트 
+    코드값을 물고있어서 CODE_VALUE 쌍으로 이루어져 값 선택시 VALUE를 RETURN해주는 컴포넌트
 
-      Props - ({props, onSelect, placeholder, readOnly})
-      * props(map): 컴포넌트에 들어갈 조회대상 테이블의 정보
-      * onSelect(function): 선택 후 발생할 함수  
-      * placeholder(String): placeholder값
-      * readOnly(boolean):readOnly 여부
+    Props - ({props, onSelect, label, placeholder, value, readOnly, required})
+    - props(map): 컴포넌트에 들어갈 조회대상 테이블의 정보
+    - onSelect(function): 선택 후 발생할 함수
+    - label (String): 좌측에 붙는 라벨
+    - placeholder(String): placeholder값
+    - value(object): 값을 리턴해줄 곳
+    - readOnly(boolean): readOnly 여부
+    - required (boolean): 필수값 여부
+
+  + [콤보박스_CustomCdComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomCdComboBox.js)    
+  <img width="217" alt="CustomCdComboBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/729d35be-542f-41d4-828c-83ae6842d426">
+
+
+    사전에 정해진 코드값을 파라미터로 넘길 시 해당 코드에 대한 VALUE를 선택지로 넘겨주고, 값 선택시 코드를 RETURN해주는 컴포넌트
+
+    Props - ({ param, placeholderText, onSelect, name, value, readOnly, between, label, required, showClearValue })
+    - param (String): 컴포넌트에 들어갈 조회대상 테이블의 정보
+    - placeholderText (String): placeholder값
+    - onSelect(function): 선택 후 발생할 함수
+    - name (String): 콤보박스의 이름
+    - value (object): 값을 리턴해줄 곳
+    - readOnly(boolean): readOnly 여부
+    - between (boolean): 코드값 between이 필요한 경우
+    - label (String): 좌측에 붙는 라벨
+    - required (boolean): 필수값 여부
 
   + [날짜기한선택_CustomDateRangeBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
-    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/287df0d5-cde5-4e2d-a39f-4252922a72d9)
+    <img width="242" alt="CustomDateRangeBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e25f45c5-a32c-4c9d-9f14-06d1bf9b5f46">
 
     날짜의 시작일자와 종료일자를 return해주는 컴포넌트 
 
     Props - ({ onStartDateChange, onEndDateChange })
-      * onStartDateChange(function): 시작일자 선택시 호출될 함수 
-      * onEndDateChange (function): 종료일자 선택시 호출될 함수 
-
-  + [라벨_입력:UI_SET_CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
-    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/81d60e5f-75ed-43bf-809f-5f143f2e4741)
-
-    라벨과 다양한 입력폼을 하나의 SET으로 묶어놓은 컴포넌트 
-
-    Props - ({props, onSelect, value, readOnly})
-      * props(map): type-데이터항목, props.name-항목명, props.required-필수여부
-      * onSelect(function): 선택 후 발생할 함수  
-      * value(String): 변경되는 입력컴포넌트의 값
-      * readOnly(boolean):readOnly 여부
-
+    - onStartDateChange(function): 시작일자 선택시 호출될 함수
+    - onEndDateChange (function): 종료일자 선택시 호출될 함수
+ 
   + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
     ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
     내용 입력 시 사용하는 Html 편집기
