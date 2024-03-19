@@ -17,6 +17,23 @@
 
       [JSON활용 파라미터 설정 예시](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/pages/project/manage/ProjectListJson.json)
       [props  - searchParams / popup - popup ]
+  + [게시글 입력양식_BoardInputForm](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/composite/BoardInputForm.js)
+    ![BoardInputForm](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/9b7fb126-eb6d-4610-959c-f24a792cd702)
+
+     게시글을 입력하기 위한 form
+
+     Props - ({ edit, data, setData, attachments, setAttachments, attachFileDelete, typeChk, setTypeChk, editMode, newAttachments, setNewAttachments })
+     - edit: 입력 항목에 대한 정보를 포함
+     - data: 입력 form 객체
+     - setData: 입력된 내용을 담기 위한 setState
+     - attachments: 첨부파일 객체
+     - setAttachments: 첨부된 파일을 담기 위한 setState
+     - attachFileDelete: 수정 시에 첨부파일 개별 삭제에 필요한 함수
+     - typeChk: 체크박스 값들의 정보를 포함한 객체
+     - setTypeChk: 체크박스 변경 여부가 들어가는 setState
+     - editMode: 등록과 수정을 구별하는 값
+     - newAttachments: 수정 시에 기존 파일을 보여주기 위한 객체
+     - setNewAttachments: 수정시에 기존 파일을 옮겨 담는 setState
 # 단일컴포넌트
 
 + [단일컴포넌트](https://github.com/jin-kyu-kim/newTrSystem/tree/main/front/src/components/unit)
