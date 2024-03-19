@@ -164,7 +164,7 @@
 ## 테이블 컴포넌트
 
 + [기본테이블_CustomTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomTable.js)
-    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/6d5e2c7d-a825-484d-9014-93e67c24b295)
+    ![CustomTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/1cfd9aab-260c-4110-818e-d8721468cbba)
 
     그리드 형식의 기본 조회용 테이블
 
@@ -180,12 +180,19 @@
     - onClick(function): 버튼 랜더링으로 생성된 버튼을 클릭 시 호출되는 함수
     - wordWrap(function): DataGrid의 wordWrapEnabled 속성(컬럼의 Width보다 데이터가 길 경우 자동으로 줄바꿈) 사용 여부
     - onRowClick(function) 테이블 row 클릭 시 호출되는 함수:
+    ![CustomTable prop 1](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/5517ae52-938f-4624-9788-9e705d1f215c)
+    ![CustomTable prop 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/a4973031-21d0-4371-854c-f215a86a5275)
 
 + [기본테이블_CustombudgetTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustombudgetTable.js)
+    ![customBudgetTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/d9c8b728-cf62-4c66-a5df-bdb20ad31b11)
+
     가로로 생성되는 형식의 조회용 테이블
+
     Props – ({header, column})
    - header(array): 테이블의 헤더에 해당하는 컬럼
    - column: DataGrid 화면에 표출되는 값
+   <img width="425" alt="CustombudgetTable prop" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/60046335-8f57-4ba7-a5c3-665722fb6ed0">
+
 + [행추가테이블_CustomAddTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomAddTable.js)
     ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/1a43dcb0-6847-4998-8650-b9d13ec98c05)
     Datagrid에 버튼 클릭으로 행을 추가하여 내용을 작성할 수 있는 컴포넌트 
