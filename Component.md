@@ -220,12 +220,15 @@
      * doublePk: pk가 2개인 경우 필요한 props
 
 + [세로형 테이블_CustomHorizontalTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomHorizontalTable.js)
-
+  
+  ![CustomHorizontalTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6a1e5c9c-3500-4f32-99d0-da2c89604bea)
   세로로 데이터가 표출되는 테이블. 4열 구조(header : data, header: data)
 
   Props - ({ headers, column })
-  - Headers : Header에 대한 정보를 담는다. Array-object구조 \[ { },{ } \]
-  - Column : 해당 해더에 대한 데이터의 정보를 담는다. object구조 { }
 
-  
+  - Headers : Header에 대한 정보를 담는다. Array-object구조 \[ { },{ } \]
+  ![CustomHorizontalTable Headers](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4a765fe2-1865-4020-b2b9-c52d985f08e3)
+  - Column : 해당 해더에 대한 데이터의 정보를 담는다. object구조 { }
+  ![CustomHorizontalTable column](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e6ec5959-62c4-41f6-8630-ccd74c4f2b85)
+
 ## 버튼컴포넌트
