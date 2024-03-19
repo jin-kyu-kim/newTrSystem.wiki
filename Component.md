@@ -66,23 +66,16 @@
       * onStartDateChange(function): 시작일자 선택시 호출될 함수 
       * onEndDateChange (function): 종료일자 선택시 호출될 함수 
 
-  + [라벨_입력폼 CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomLabelValue.js)
-  
-    <img width="622" alt="CustomLabelValue" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6f8f0f43-8fb1-4429-83bb-0c353fdde6dd">
+  + [라벨_입력:UI_SET_CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
+    ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/81d60e5f-75ed-43bf-809f-5f143f2e4741)
 
-    라벨과 입력 폼을 하나의 SET으로 묶어놓은 컴포넌트
-    Props – ({props, onSelect, value, readOnly})
-    - Props(map)
-      - type: 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
-      - name: 입력폼 구분자로 key 값으로 사용
-      - label: 입력폼 구분자로 화면에 표출되는 값으로 사용
-      - required: true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
-      - placeholder: 데이터가 없을 때 입력창에 표출될 텍스트
-      - param: ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
-    - onSelect(function): 입력폼 값을 선택/입력 후 발생할 함수
-    - value(String): 변경되는 입력컴포넌트의 값
-    - readOnly(Boolean): readOnly 여부를 true/false로 지정
-    ![CustomLabelValue 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/24391596-2da3-4c88-9304-9aabbd79933e)
+    라벨과 다양한 입력폼을 하나의 SET으로 묶어놓은 컴포넌트 
+
+    Props - ({props, onSelect, value, readOnly})
+      * props(map): type-데이터항목, props.name-항목명, props.required-필수여부
+      * onSelect(function): 선택 후 발생할 함수  
+      * value(String): 변경되는 입력컴포넌트의 값
+      * readOnly(boolean):readOnly 여부
 
   + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
     ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
@@ -141,6 +134,24 @@
    - mtgCodeList \[\] : 상세입력화면 표현에 사용될 회의실코드 데이터
    - empList \[\] : 상세입력화면 표현에 사용될 직원목록 데이터
 
+  + [라벨_입력폼 CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomLabelValue.js)
+
+    <img width="622" alt="CustomLabelValue" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6f8f0f43-8fb1-4429-83bb-0c353fdde6dd">
+
+    라벨과 입력 폼을 하나의 SET으로 묶어놓은 컴포넌트
+    Props – ({props, onSelect, value, readOnly})
+    - Props(map)
+      - type: 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
+      - name: 입력폼 구분자로 key 값으로 사용
+      - label: 입력폼 구분자로 화면에 표출되는 값으로 사용
+      - required: true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
+      - placeholder: 데이터가 없을 때 입력창에 표출될 텍스트
+      - param: ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
+    - onSelect(function): 입력폼 값을 선택/입력 후 발생할 함수
+    - value(String): 변경되는 입력컴포넌트의 값
+    - readOnly(Boolean): readOnly 여부를 true/false로 지정
+    ![CustomLabelValue 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/24391596-2da3-4c88-9304-9aabbd79933e)
+
 ## 테이블 컴포넌트
 
 + [기본테이블_CustomTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomTable.js)
@@ -178,15 +189,16 @@
 + [원가성테이블_CustomCostTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomCostTable.js)
     ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/150107741/c7eb33ac-93a2-4928-b310-2f3147a6abf8)
 
-    행을 한줄씩 추가하며 필요한 월의 수만큼 표를 그려주는 테이블 
+    그리드 오른쪽 하단의 행 추가 버튼을 눌러 행을 한줄씩 추가하며, 필요한 월의 수만큼 유동적으로 컬럼을 그려주는 테이블
+    Props – ({columns, values, json, ctrtYmd, stbleEndYmd, prjctId, bgtMngOdrTobe,})
 
-    Props - ({ keyColumn, columns, values, summaryColumn, tabId })
-      * keyColumn(String): 테이블의 기준이되는 컬럼 명
-      * columns(Array): 테이블의 헤더에 들어갈 컬럼항목의 이름 배열
-      * values(Array): 테이블 표출 데이터
-      * onRowDblClick(function):테이블을 더블 클릭 했을때 발생시킬 함수
-      * summaryColumn(Array): 데이터 통계성를 낼 대상 컬럼 명의 배열
-      * tabId(String) : 관리하는 Tab의 ID
+    - columns : Datagrid의 고정 컬럼에 대한 정보
+    - values : Datagrid에 들어갈 정보 array-object \[{}\] 데이터가 온다.
+    - json : 호출하는 부모창쪽의 json정보 테이블 및 팝업에 대한 정보가 들어있다.
+    - ctrtYmd : 사업시작일자 ex)“2024-01-11” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
+    - stbleEndYmd : 경비사용종료일자 ex)”2024-05-12” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
+    - prjctId : 해당 프로젝트의 id값 string
+    - bgtMngOdrTobe : 해당프로그램의 tobe차수 string
 
 + [편집용 목록테이블_CustomEditTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomEditTable.js)
     ![CustomEditTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/fe0ed12c-0027-45ba-8a95-40a3bfccb9ba)
@@ -201,4 +213,14 @@
      * masterDetail : 해당 row에 해당하는 하위 내용이 있을 경우 사용
      ![CustomEditTable Prop masterDetail](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/14108874-9feb-4d8f-87d7-6ddd098e4994)
      * doublePk: pk가 2개인 경우 필요한 props
+
++ [세로형 테이블_CustomHorizontalTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomHorizontalTable.js)
+
+  세로로 데이터가 표출되는 테이블. 4열 구조(header : data, header: data)
+
+  Props - ({ headers, column })
+  - Headers : Header에 대한 정보를 담는다. Array-object구조 \[ { },{ } \]
+  - Column : 해당 해더에 대한 데이터의 정보를 담는다. object구조 { }
+
+  
 ## 버튼컴포넌트
