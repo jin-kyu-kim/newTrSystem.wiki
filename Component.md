@@ -87,8 +87,31 @@
      * placeholder : 입력되기 전 보이는 placeholder
      * value : 수정을 위해 필요한 데이터
 
-  + [HTML 편집기_CustomEditTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
+  + [월별 달력_Calendar](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.js)
+    ![Calendar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/34e2b22f-a43a-4e81-9e6f-acc44f90ae15)
+    Props – ({values, headerToolbar, initialView, initCssValue, searchEvent})
+    * Values[] : 화면에 표현될 json 데이터
+    * (Values[]하위 )[title : calandar안에 표현될 데이터, 
+        date : 데이터를 표현하고싶은 일자(YYYYMMDD)]
+    * headerToolbar[] : 헤더에 표현될 버튼 리스트 
+    * (headerToolbar 하위) 항목 : [left, center, right] : [prevYear, nextYear, title, prev, next
 
+  + [부서/이름/직급조회_CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomEmpComboBox.js)
+    ![CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/98229702-9b45-4be6-9b1c-af1476328bb8)
+    Props – ({value, readOnly, onValueChange, useEventBoolean, showClearButton})
+     * values : 화면에 표현될 데이터 현재는 valueExpr="empId" 으로 고정되어 있음으로 value도 empId만 적용가능함.
+     * readOnly(Boolean) : readOnly 적용여부
+     * onValueChange : 값이 변경될 때 발생하는 함수
+     * return(onValueChange  하위) : 선택값이 있으면 선택값으로 리턴하며, 초기화버튼 사용 시 빈 값 전달
+     ![CustomEmpComboBox prop onValueChange return](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/39b6b831-7492-45c6-b514-306fcbfce714)
+     * useEventBoolean(Boolean): onValueChange 함수 실행여부
+     * showClearButton(Boolean) : 초기화버튼 사용여부
+
+   + [스케줄러(회의실)_CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomScheduler.js) 
+     ![CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/a4a4eed1-2c09-49ea-b123-927b12a337c6)
+     Props – ({mtgRoomList, mtgRoomRsvtAtdrnList, mtgCodeList, empList})
+     - [mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합 배열로 통합 해야함.
+     
 ## 테이블 컴포넌트
 
 + [기본테이블_CustomTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomTable.js)
