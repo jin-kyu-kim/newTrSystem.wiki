@@ -77,6 +77,18 @@
       * value(String): 변경되는 입력컴포넌트의 값
       * readOnly(boolean):readOnly 여부
 
+  + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
+    ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
+    내용 입력 시 사용하는 Html 편집기
+    Props - ({ column, data, setData, placeholder, value })
+     * column : 입력한 데이터의 저장을 위한 컬럼명
+     * data : 입력 form 객체
+     * setData : 입력된 내용을 담기 위한 setState
+     * placeholder : 입력되기 전 보이는 placeholder
+     * value : 수정을 위해 필요한 데이터
+
+  + [HTML 편집기_CustomEditTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
+
 ## 테이블 컴포넌트
 
 + [기본테이블_CustomTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomTable.js)
@@ -124,4 +136,17 @@
       * summaryColumn(Array): 데이터 통계성를 낼 대상 컬럼 명의 배열
       * tabId(String) : 관리하는 Tab의 ID
 
++ [편집용 목록테이블_CustomEditTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomEditTable.js)
+    ![CustomEditTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/fe0ed12c-0027-45ba-8a95-40a3bfccb9ba)
+    데이터 row의 입력, 수정, 삭제가 모두 가능한 테이블로, 입력폼으로 등록과 수정이 가능
+
+    Props - ({ keyColumn, columns, values, tbNm, handleYnVal, masterDetail, doublePk })
+     * keyColumn : DataGrid 각 row의 key값이며, row 수정과 삭제 시에 사용
+     * columns : DataGrid의 제목행의 열 정보가 담긴 값. 필드명과 editType, validation 정보를 포함
+     * values : DataGrid에 표출되는 데이터
+     * tbNm : 입력, 수정, 삭제에 필요한 테이블 명
+     * handleYnVal : editType이 toggle인 경우 별도로 해당 값을 제어하는 함수
+     * masterDetail : 해당 row에 해당하는 하위 내용이 있을 경우 사용
+     ![CustomEditTable Prop masterDetail](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/14108874-9feb-4d8f-87d7-6ddd098e4994)
+     * doublePk: pk가 2개인 경우 필요한 props
 ## 버튼컴포넌트
