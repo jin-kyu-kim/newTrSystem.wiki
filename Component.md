@@ -36,7 +36,28 @@
 # 단일컴포넌트
 
 + [단일컴포넌트](https://github.com/jin-kyu-kim/newTrSystem/tree/main/front/src/components/unit)
-## COMBOBOX 컴포넌트
+
+## INPUT 컴포넌트
+  + [라벨_입력폼 CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomLabelValue.js)
+
+    <img width="622" alt="CustomLabelValue" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6f8f0f43-8fb1-4429-83bb-0c353fdde6dd">
+
+    라벨과 입력 폼을 하나의 SET으로 묶어놓은 컴포넌트
+
+    Props – ({props, onSelect, value, readOnly})
+
+    * Props(map)
+      * type : 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
+      * name : 입력폼 구분자로 key 값으로 사용
+      * label : 입력폼 구분자로 화면에 표출되는 값으로 사용
+      * required : true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
+      * placeholder : 데이터가 없을 때 입력창에 표출될 텍스트
+      * param : ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
+    * onSelect(function) : 입력폼 값을 선택/입력 후 발생할 함수
+    * value(String) : 변경되는 입력컴포넌트의 값
+    * readOnly(Boolean) : readOnly 여부를 true/false로 지정
+       ![CustomLabelValue 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/24391596-2da3-4c88-9304-9aabbd79933e)
+  ### COMBOBOX 컴포넌트
 
   + [콤보박스_CustomComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomComboBox.js)
   
@@ -86,8 +107,7 @@
        ![CustomEmpComboBox prop onValueChange return](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/39b6b831-7492-45c6-b514-306fcbfce714)
     * useEventBoolean(Boolean) : onValueChange 함수 실행여부
     * showClearButton(Boolean) : 초기화버튼 사용여부
-
-## DATEBOX 컴포넌트
+  ### DATEBOX 컴포넌트
   + [날짜기한선택_CustomDateRangeBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
 
     <img width="242" alt="CustomDateRangeBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e25f45c5-a32c-4c9d-9f14-06d1bf9b5f46">
@@ -97,27 +117,7 @@
     Props - ({ onStartDateChange, onEndDateChange })
     * onStartDateChange(function) : 시작일자 선택시 호출될 함수
     * onEndDateChange (function) : 종료일자 선택시 호출될 함수
-## INPUT 컴포넌트
-  + [라벨_입력폼 CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomLabelValue.js)
-
-    <img width="622" alt="CustomLabelValue" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6f8f0f43-8fb1-4429-83bb-0c353fdde6dd">
-
-    라벨과 입력 폼을 하나의 SET으로 묶어놓은 컴포넌트
-
-    Props – ({props, onSelect, value, readOnly})
-
-    * Props(map)
-      * type : 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
-      * name : 입력폼 구분자로 key 값으로 사용
-      * label : 입력폼 구분자로 화면에 표출되는 값으로 사용
-      * required : true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
-      * placeholder : 데이터가 없을 때 입력창에 표출될 텍스트
-      * param : ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
-    * onSelect(function) : 입력폼 값을 선택/입력 후 발생할 함수
-    * value(String) : 변경되는 입력컴포넌트의 값
-    * readOnly(Boolean) : readOnly 여부를 true/false로 지정
-       ![CustomLabelValue 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/24391596-2da3-4c88-9304-9aabbd79933e)
-## SELECTBOX 컴포넌트
+  ### SELECTBOX 컴포넌트
 
   + [프로젝트자동조회_AutoCompleteProject](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/AutoCompleteProject.js)
   
@@ -147,56 +147,6 @@
       ![AutoCompleteName Prop onValueChange](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4409e6e2-82ed-46fc-86c4-d5678c8680fd)
     * readOnlyValue : 사용자가 값을 선택할 수 없는 읽기 전용 모드를 설정하는 Boolean 값
     * value : selectbox의 초기값 설정 및 사용자가 선택 및 입력한 값 변경 시 value 업데이트
-
-## 기타 컴포넌트
-
-  + [월별 달력_Calendar](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.js)
-    ![Calendar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/34e2b22f-a43a-4e81-9e6f-acc44f90ae15)
-    화면에 표현할 데이터를 전달받아 달력의 형태로 표현한다.
-
-    Props – ({values, headerToolbar, initialView, initCssValue, searchEvent})
-
-    * Values\[\] : 화면에 표현될 json 데이터
-      * \[title : calandar안에 표현될 데이터,  
-              date : 데이터를 표현하고싶은 일자(YYYYMMDD)\]
-
-    * headerToolbar\[\] : 헤더에 표현될 버튼 리스트
-      * 항목 : \[left, center, right\] : \[prevYear, nextYear, title, prev, next\]
-
-        ![Calendar prop headerToolbar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/49f134ac-7574-4025-a446-5ab2bce1f923)
-    * initialView\[\] : 화면 최초 로드 시 보여질 calendar 유형  (리스트, 일별, 주별, 월별)
-    * initCssValue(string) : FullCalendar css 변경 희망 시 해당 컴포넌트를 묶을  
-        &lt;div&gt; 태그의 className 해당값 설정 후 css 파일에 원하는 코드 추가필요 [참조](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.css)
-    * searchEvent\[\] : 이동하고 싶은 년월
-    * 필수항목 : searchDate(MM), searchYear(YYYY)
-
-   + [스케줄러(회의실)_CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomScheduler.js) 
-
-     ![CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/a4a4eed1-2c09-49ea-b123-927b12a337c6)
-     일정을 스케줄의 형태로 관리한다.
-     
-     Props – ({mtgRoomList, mtgRoomRsvtAtdrnList, mtgCodeList, empList})
-     * mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList\] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합배열으로 통합 해야함.
-     * mtgRoomList \[\] : 일정표현에 사용될 데이터
-       * \[text: 일정표시내용,  
-        startDate : 일정 시작일자,  
-        endDate : 일정 종료일자\]
-
-         ![CustomScheduler Prop mtgRoomList](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a624632-99a3-4613-b71c-178aa58fb54a)
-     * mtgRoomRsvtAtdrnList \[\] : 상세입력화면 표현에 사용될 회의참석자 데이터
-     * mtgCodeList \[\] : 상세입력화면 표현에 사용될 회의실코드 데이터
-     * empList \[\] : 상세입력화면 표현에 사용될 직원목록 데이터
-  
-  + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
-    ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
-    내용 입력 시 사용하는 Html 편집기
-
-    Props - ({ column, data, setData, placeholder, value })
-     * column : 입력한 데이터의 저장을 위한 컬럼명
-     * data : 입력 form 객체
-     * setData : 입력된 내용을 담기 위한 setState
-     * placeholder : 입력되기 전 보이는 placeholder
-     * value : 수정을 위해 필요한 데이터
 
 ## 테이블 컴포넌트
 
@@ -306,6 +256,52 @@
      ![CustomEditTable Prop masterDetail](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/14108874-9feb-4d8f-87d7-6ddd098e4994)
      * doublePk: pk가 2개인 경우 필요한 props
 
+## 기타 컴포넌트
 
+  + [월별 달력_Calendar](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.js)
+    ![Calendar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/34e2b22f-a43a-4e81-9e6f-acc44f90ae15)
+    화면에 표현할 데이터를 전달받아 달력의 형태로 표현한다.
 
-## 버튼컴포넌트
+    Props – ({values, headerToolbar, initialView, initCssValue, searchEvent})
+
+    * Values\[\] : 화면에 표현될 json 데이터
+      * \[title : calandar안에 표현될 데이터,  
+              date : 데이터를 표현하고싶은 일자(YYYYMMDD)\]
+
+    * headerToolbar\[\] : 헤더에 표현될 버튼 리스트
+      * 항목 : \[left, center, right\] : \[prevYear, nextYear, title, prev, next\]
+
+        ![Calendar prop headerToolbar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/49f134ac-7574-4025-a446-5ab2bce1f923)
+    * initialView\[\] : 화면 최초 로드 시 보여질 calendar 유형  (리스트, 일별, 주별, 월별)
+    * initCssValue(string) : FullCalendar css 변경 희망 시 해당 컴포넌트를 묶을  
+        &lt;div&gt; 태그의 className 해당값 설정 후 css 파일에 원하는 코드 추가필요 [참조](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.css)
+    * searchEvent\[\] : 이동하고 싶은 년월
+    * 필수항목 : searchDate(MM), searchYear(YYYY)
+
+   + [스케줄러(회의실)_CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomScheduler.js) 
+
+     ![CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/a4a4eed1-2c09-49ea-b123-927b12a337c6)
+     일정을 스케줄의 형태로 관리한다.
+     
+     Props – ({mtgRoomList, mtgRoomRsvtAtdrnList, mtgCodeList, empList})
+     * mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList\] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합배열으로 통합 해야함.
+     * mtgRoomList \[\] : 일정표현에 사용될 데이터
+       * \[text: 일정표시내용,  
+        startDate : 일정 시작일자,  
+        endDate : 일정 종료일자\]
+
+         ![CustomScheduler Prop mtgRoomList](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a624632-99a3-4613-b71c-178aa58fb54a)
+     * mtgRoomRsvtAtdrnList \[\] : 상세입력화면 표현에 사용될 회의참석자 데이터
+     * mtgCodeList \[\] : 상세입력화면 표현에 사용될 회의실코드 데이터
+     * empList \[\] : 상세입력화면 표현에 사용될 직원목록 데이터
+  
+  + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
+    ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
+    내용 입력 시 사용하는 Html 편집기
+
+    Props - ({ column, data, setData, placeholder, value })
+     * column : 입력한 데이터의 저장을 위한 컬럼명
+     * data : 입력 form 객체
+     * setData : 입력된 내용을 담기 위한 setState
+     * placeholder : 입력되기 전 보이는 placeholder
+     * value : 수정을 위해 필요한 데이터
