@@ -11,7 +11,7 @@
       Props - (callback , props, popup)
       * callback(fucntion) : 해당 set에서 취합 된 조회 내용을 사용할 함수
       * props(map) : 여러개가 연결된 컴포넌트 조합중에서 사용할 컴포넌트를 선택하는 함수 
-      * popup(map) :(option)팝업이 존재할 때만 사용한다. 팝업의 속성 등을 정리한다. 
+      * popup(map) : (option)팝업이 존재할 때만 사용한다. 팝업의 속성 등을 정리한다. 
 
 
       [JSON활용 파라미터 설정 예시](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/pages/project/manage/ProjectListJson.json)
@@ -22,21 +22,102 @@
      게시글을 입력하기 위한 form
 
      Props - ({ edit, data, setData, attachments, setAttachments, attachFileDelete, typeChk, setTypeChk, editMode, newAttachments, setNewAttachments })
-     - edit: 입력 항목에 대한 정보를 포함
-     - data: 입력 form 객체
-     - setData: 입력된 내용을 담기 위한 setState
-     - attachments: 첨부파일 객체
-     - setAttachments: 첨부된 파일을 담기 위한 setState
-     - attachFileDelete: 수정 시에 첨부파일 개별 삭제에 필요한 함수
-     - typeChk: 체크박스 값들의 정보를 포함한 객체
-     - setTypeChk: 체크박스 변경 여부가 들어가는 setState
-     - editMode: 등록과 수정을 구별하는 값
-     - newAttachments: 수정 시에 기존 파일을 보여주기 위한 객체
-     - setNewAttachments: 수정시에 기존 파일을 옮겨 담는 setState
+     * edit : 입력 항목에 대한 정보를 포함
+     * data : 입력 form 객체
+     * setData : 입력된 내용을 담기 위한 setState
+     * attachments : 첨부파일 객체
+     * setAttachments : 첨부된 파일을 담기 위한 setState
+     * attachFileDelete : 수정 시에 첨부파일 개별 삭제에 필요한 함수
+     * typeChk : 체크박스 값들의 정보를 포함한 객체
+     * setTypeChk : 체크박스 변경 여부가 들어가는 setState
+     * editMode : 등록과 수정을 구별하는 값
+     * newAttachments : 수정 시에 기존 파일을 보여주기 위한 객체
+     * setNewAttachments : 수정시에 기존 파일을 옮겨 담는 setState
 # 단일컴포넌트
 
 + [단일컴포넌트](https://github.com/jin-kyu-kim/newTrSystem/tree/main/front/src/components/unit)
-## INPUT컴포넌트
+## COMBOBOX 컴포넌트
+
+  + [콤보박스_CustomComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomComboBox.js)
+  
+    <img width="137" alt="CustomComboBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a163935-e4ae-4838-ac3e-27195bf700e8">
+
+    코드값을 물고있어서 CODE_VALUE 쌍으로 이루어져 값 선택시 VALUE를 RETURN해주는 컴포넌트
+
+    Props - ({props, onSelect, label, placeholder, value, readOnly, required})
+    - props(map) : 컴포넌트에 들어갈 조회대상 테이블의 정보
+    - onSelect(function) : 선택 후 발생할 함수
+    - label (String) : 좌측에 붙는 라벨
+    - placeholder(String) : placeholder값
+    - value(object) : 값을 리턴해줄 곳
+    - readOnly(boolean) : readOnly 여부
+    - required (boolean) : 필수값 여부
+
+  + [콤보박스_CustomCdComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomCdComboBox.js)
+
+    <img width="217" alt="CustomCdComboBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/729d35be-542f-41d4-828c-83ae6842d426">
+
+ 
+    사전에 정해진 코드값을 파라미터로 넘길 시 해당 코드에 대한 VALUE를 선택지로 넘겨주고, 값 선택시 코드를 RETURN해주는 컴포넌트
+
+    Props - ({ param, placeholderText, onSelect, name, value, readOnly, between, label, required, showClearValue })
+    - param (String) : 컴포넌트에 들어갈 조회대상 테이블의 정보
+    - placeholderText(String) : placeholder값
+    - onSelect(function) : 선택 후 발생할 함수
+    - name (String) : 콤보박스의 이름
+    - value (object) : 값을 리턴해줄 곳
+    - readOnly(boolean) : readOnly 여부
+    - between (boolean) : 코드값 between이 필요한 경우
+    - label (String) : 좌측에 붙는 라벨
+    - required (boolean) : 필수값 여부
+  
+  + [부서/이름/직급조회_CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomEmpComboBox.js)
+
+    ![CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/98229702-9b45-4be6-9b1c-af1476328bb8)
+
+    부서_이름_직급의 순서로 직원목록을 조회한다.
+
+    Props – ({value, readOnly, onValueChange, useEventBoolean, showClearButton})
+    - Values : 화면에 표현될 데이터 현재는 valueExpr="empId" 으로 고정되어 있음으로 value도 empId만 적용가능함.
+    - readOnly(Boolean) : readOnly 적용여부
+    - onValueChange : 값이 변경될 때 발생하는 함수
+      - return : 선택값이 있으면 선택값으로 리턴하며, 초기화버튼 사용 시 빈 값 전달
+
+       ![CustomEmpComboBox prop onValueChange return](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/39b6b831-7492-45c6-b514-306fcbfce714)
+    - useEventBoolean(Boolean) : onValueChange 함수 실행여부
+    - showClearButton(Boolean) : 초기화버튼 사용여부
+
+## DATEBOX 컴포넌트
+  + [날짜기한선택_CustomDateRangeBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
+
+    <img width="242" alt="CustomDateRangeBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e25f45c5-a32c-4c9d-9f14-06d1bf9b5f46">
+
+    날짜의 시작일자와 종료일자를 return해주는 컴포넌트 
+
+    Props - ({ onStartDateChange, onEndDateChange })
+    - onStartDateChange(function) : 시작일자 선택시 호출될 함수
+    - onEndDateChange (function) : 종료일자 선택시 호출될 함수
+## INPUT 컴포넌트
+  + [라벨_입력폼 CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomLabelValue.js)
+
+    <img width="622" alt="CustomLabelValue" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6f8f0f43-8fb1-4429-83bb-0c353fdde6dd">
+
+    라벨과 입력 폼을 하나의 SET으로 묶어놓은 컴포넌트
+
+    Props – ({props, onSelect, value, readOnly})
+
+    - Props(map)
+      - type : 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
+      - name : 입력폼 구분자로 key 값으로 사용
+      - label : 입력폼 구분자로 화면에 표출되는 값으로 사용
+      - required : true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
+      - placeholder : 데이터가 없을 때 입력창에 표출될 텍스트
+      - param : ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
+    - onSelect(function) : 입력폼 값을 선택/입력 후 발생할 함수
+    - value(String) : 변경되는 입력컴포넌트의 값
+    - readOnly(Boolean) : readOnly 여부를 true/false로 지정
+       ![CustomLabelValue 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/24391596-2da3-4c88-9304-9aabbd79933e)
+## SELECTBOX 컴포넌트
 
   + [프로젝트자동조회_AutoCompleteProject](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/AutoCompleteProject.js)
   
@@ -47,11 +128,11 @@
     Props - ({placeHolderText, onValueChange})
       * placeHolderText : selectbox의 placeholder로 넣고 싶은 String 값
 
-      ![AutoCompleteProject Prop placeHolderText](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/9e6a7f6b-a971-41a8-9904-c3714198c27b)
+         ![AutoCompleteProject Prop placeHolderText](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/9e6a7f6b-a971-41a8-9904-c3714198c27b)
 
       * onValueChange : selectbox에 입력하는 값이 변경될 때 실행되는 함수
 
-      ![AutoCompleteProject Prop onValueChange](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/d5ccf372-bb5f-4374-9b2f-ed6edb910444)
+         ![AutoCompleteProject Prop onValueChange](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/d5ccf372-bb5f-4374-9b2f-ed6edb910444)
 
   + [직원명자동조회_AutoCompleteName](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/AutoCompleteName.js)
     직원을 빠르게 검색할 수 있는 자도오안성 기능을 제공하는 컴포넌트 
@@ -60,100 +141,34 @@
     Props - ({ placeholderText, onValueChange, readOnlyValue, value }) 
     * placeholderText : selectbox의 placeholder로 넣고 싶은 String 값
 
-    ![AutoCompleteName Prop placeholderText](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/42a14e77-61f6-4e90-a19d-861c055da00a)
+      ![AutoCompleteName Prop placeholderText](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/42a14e77-61f6-4e90-a19d-861c055da00a)
     * onValueChange : selectbox에 입력하는 값이 변경될 때 실행되는 함수
 
-    ![AutoCompleteName Prop onValueChange](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4409e6e2-82ed-46fc-86c4-d5678c8680fd)
+      ![AutoCompleteName Prop onValueChange](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4409e6e2-82ed-46fc-86c4-d5678c8680fd)
     * readOnlyValue : 사용자가 값을 선택할 수 없는 읽기 전용 모드를 설정하는 Boolean 값
     * value : selectbox의 초기값 설정 및 사용자가 선택 및 입력한 값 변경 시 value 업데이트
 
-  + [콤보박스_CustomComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomComboBox.js)
-  
-    <img width="137" alt="CustomComboBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a163935-e4ae-4838-ac3e-27195bf700e8">
-
-    코드값을 물고있어서 CODE_VALUE 쌍으로 이루어져 값 선택시 VALUE를 RETURN해주는 컴포넌트
-
-    Props - ({props, onSelect, label, placeholder, value, readOnly, required})
-    - props(map): 컴포넌트에 들어갈 조회대상 테이블의 정보
-    - onSelect(function): 선택 후 발생할 함수
-    - label (String): 좌측에 붙는 라벨
-    - placeholder(String): placeholder값
-    - value(object): 값을 리턴해줄 곳
-    - readOnly(boolean): readOnly 여부
-    - required (boolean): 필수값 여부
-
-  + [콤보박스_CustomCdComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomCdComboBox.js)
-
-    <img width="217" alt="CustomCdComboBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/729d35be-542f-41d4-828c-83ae6842d426">
-
-
-    사전에 정해진 코드값을 파라미터로 넘길 시 해당 코드에 대한 VALUE를 선택지로 넘겨주고, 값 선택시 코드를 RETURN해주는 컴포넌트
-
-    Props - ({ param, placeholderText, onSelect, name, value, readOnly, between, label, required, showClearValue })
-    - param (String): 컴포넌트에 들어갈 조회대상 테이블의 정보
-    - placeholderText (String): placeholder값
-    - onSelect(function): 선택 후 발생할 함수
-    - name (String): 콤보박스의 이름
-    - value (object): 값을 리턴해줄 곳
-    - readOnly(boolean): readOnly 여부
-    - between (boolean): 코드값 between이 필요한 경우
-    - label (String): 좌측에 붙는 라벨
-    - required (boolean): 필수값 여부
-
-  + [날짜기한선택_CustomDateRangeBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
-
-    <img width="242" alt="CustomDateRangeBox" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e25f45c5-a32c-4c9d-9f14-06d1bf9b5f46">
-
-    날짜의 시작일자와 종료일자를 return해주는 컴포넌트 
-
-    Props - ({ onStartDateChange, onEndDateChange })
-    - onStartDateChange(function): 시작일자 선택시 호출될 함수
-    - onEndDateChange (function): 종료일자 선택시 호출될 함수
- 
-  + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
-    ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
-    내용 입력 시 사용하는 Html 편집기
-    Props - ({ column, data, setData, placeholder, value })
-     * column : 입력한 데이터의 저장을 위한 컬럼명
-     * data : 입력 form 객체
-     * setData : 입력된 내용을 담기 위한 setState
-     * placeholder : 입력되기 전 보이는 placeholder
-     * value : 수정을 위해 필요한 데이터
+## 기타 컴포넌트
 
   + [월별 달력_Calendar](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.js)
     ![Calendar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/34e2b22f-a43a-4e81-9e6f-acc44f90ae15)
     화면에 표현할 데이터를 전달받아 달력의 형태로 표현한다.
+
     Props – ({values, headerToolbar, initialView, initCssValue, searchEvent})
 
     - Values\[\] : 화면에 표현될 json 데이터
       - \[title : calandar안에 표현될 데이터,  
               date : 데이터를 표현하고싶은 일자(YYYYMMDD)\]
+
     - headerToolbar\[\] : 헤더에 표현될 버튼 리스트
-      - 항목 : \[left, center, right\] : \[prevYear, nextYear, title, prev, next\] 
-          * (headerToolbar 하위) 항목 : [left, center, right] : [prevYear, nextYear, title, prev, next]
+      - 항목 : \[left, center, right\] : \[prevYear, nextYear, title, prev, next\]
 
         ![Calendar prop headerToolbar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/49f134ac-7574-4025-a446-5ab2bce1f923)
-    - initialView\[\] : 화면 최초 로드 시 보여질 calendar 유형  
-        (리스트, 일별, 주별, 월별)
+    - initialView\[\] : 화면 최초 로드 시 보여질 calendar 유형  (리스트, 일별, 주별, 월별)
     - initCssValue(string) : FullCalendar css 변경 희망 시 해당 컴포넌트를 묶을  
         &lt;div&gt; 태그의 className 해당값 설정 후 css 파일에 원하는 코드 추가필요 [참조](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.css)
     - searchEvent\[\] : 이동하고 싶은 년월
     - 필수항목 : searchDate(MM), searchYear(YYYY)
-
-  + [부서/이름/직급조회_CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomEmpComboBox.js)
-
-    ![CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/98229702-9b45-4be6-9b1c-af1476328bb8)
-
-    부서_이름_직급의 순서로 직원목록을 조회한다.
-    Props – ({value, readOnly, onValueChange, useEventBoolean, showClearButton})
-    - Values : 화면에 표현될 데이터 현재는 valueExpr="empId" 으로 고정되어 있음으로 value도 empId만 적용가능함.
-    - readOnly(Boolean) : readOnly 적용여부
-    - onValueChange : 값이 변경될 때 발생하는 함수
-      - return : 선택값이 있으면 선택값으로 리턴하며, 초기화버튼 사용 시 빈 값 전달
-
-     ![CustomEmpComboBox prop onValueChange return](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/39b6b831-7492-45c6-b514-306fcbfce714)
-    - useEventBoolean(Boolean): onValueChange 함수 실행여부
-    - showClearButton(Boolean) : 초기화버튼 사용여부
 
    + [스케줄러(회의실)_CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomScheduler.js) 
 
@@ -161,36 +176,27 @@
      일정을 스케줄의 형태로 관리한다.
      
      Props – ({mtgRoomList, mtgRoomRsvtAtdrnList, mtgCodeList, empList})
-     \* \[mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList\] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합배열으로 통합 해야함.
+     - mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList\] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합배열으로 통합 해야함.
      - mtgRoomList \[\] : 일정표현에 사용될 데이터
        - \[text: 일정표시내용,  
         startDate : 일정 시작일자,  
         endDate : 일정 종료일자\]
 
-       ![CustomScheduler Prop mtgRoomList](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a624632-99a3-4613-b71c-178aa58fb54a)
+         ![CustomScheduler Prop mtgRoomList](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a624632-99a3-4613-b71c-178aa58fb54a)
      - mtgRoomRsvtAtdrnList \[\] : 상세입력화면 표현에 사용될 회의참석자 데이터
      - mtgCodeList \[\] : 상세입력화면 표현에 사용될 회의실코드 데이터
      - empList \[\] : 상세입력화면 표현에 사용될 직원목록 데이터
+  
+  + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
+    ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
+    내용 입력 시 사용하는 Html 편집기
 
-  + [라벨_입력폼 CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomLabelValue.js)
-
-    <img width="622" alt="CustomLabelValue" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6f8f0f43-8fb1-4429-83bb-0c353fdde6dd">
-
-    라벨과 입력 폼을 하나의 SET으로 묶어놓은 컴포넌트
-
-    Props – ({props, onSelect, value, readOnly})
-
-    - Props(map)
-      - type: 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
-      - name: 입력폼 구분자로 key 값으로 사용
-      - label: 입력폼 구분자로 화면에 표출되는 값으로 사용
-      - required: true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
-      - placeholder: 데이터가 없을 때 입력창에 표출될 텍스트
-      - param: ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
-    - onSelect(function): 입력폼 값을 선택/입력 후 발생할 함수
-    - value(String): 변경되는 입력컴포넌트의 값
-    - readOnly(Boolean): readOnly 여부를 true/false로 지정
-    ![CustomLabelValue 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/24391596-2da3-4c88-9304-9aabbd79933e)
+    Props - ({ column, data, setData, placeholder, value })
+     * column : 입력한 데이터의 저장을 위한 컬럼명
+     * data : 입력 form 객체
+     * setData : 입력된 내용을 담기 위한 setState
+     * placeholder : 입력되기 전 보이는 placeholder
+     * value : 수정을 위해 필요한 데이터
 
 ## 테이블 컴포넌트
 
@@ -224,7 +230,22 @@
    - header(array): 테이블의 헤더에 해당하는 컬럼
    - column: DataGrid 화면에 표출되는 값
 
-   <img width="425" alt="CustombudgetTable prop" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/60046335-8f57-4ba7-a5c3-665722fb6ed0">
+     <img width="425" alt="CustombudgetTable prop" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/60046335-8f57-4ba7-a5c3-665722fb6ed0">
+
++ [세로형 테이블_CustomHorizontalTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomHorizontalTable.js)
+  
+  ![CustomHorizontalTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6a1e5c9c-3500-4f32-99d0-da2c89604bea)
+
+  세로로 데이터가 표출되는 테이블. 4열 구조(header : data, header: data)
+
+  Props - ({ headers, column })
+  - Headers : Header에 대한 정보를 담는다. Array-object구조 \[ { },{ } \]
+
+    ![CustomHorizontalTable Headers](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4a765fe2-1865-4020-b2b9-c52d985f08e3)
+
+  - Column : 해당 해더에 대한 데이터의 정보를 담는다. object구조 { }
+
+    ![CustomHorizontalTable column](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e6ec5959-62c4-41f6-8630-ccd74c4f2b85)
 
 + [행추가테이블_CustomAddTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomAddTable.js)
     ![image](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/1a43dcb0-6847-4998-8650-b9d13ec98c05)
@@ -252,19 +273,19 @@
 
     - columns : Datagrid의 고정 컬럼에 대한 정보
 
-    ![CustomCostTable Prop columns](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/f8291fe1-2f6e-4e53-9947-87c91ce81364)
+      ![CustomCostTable Prop columns](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/f8291fe1-2f6e-4e53-9947-87c91ce81364)
 
-    ![CustomCostTable Prop columns2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/be39afc9-d6af-41bb-9fa6-fd4f98ab8a13)
+      ![CustomCostTable Prop columns2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/be39afc9-d6af-41bb-9fa6-fd4f98ab8a13)
 
     - values : Datagrid에 들어갈 정보 array-object \[{}\] 데이터가 온다.
 
-    ![CustomCostTable Prop values](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/46c3179e-28d5-4095-8002-dd0fe1d7c15f)
+      ![CustomCostTable Prop values](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/46c3179e-28d5-4095-8002-dd0fe1d7c15f)
 
     - json : 호출하는 부모창쪽의 json정보 테이블 및 팝업에 대한 정보가 들어있다.
 
-    ![CustomCostTable Prop json](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/fbd23aba-a291-44ec-b4ea-82bd761f2c95)
+      ![CustomCostTable Prop json](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/fbd23aba-a291-44ec-b4ea-82bd761f2c95)
 
-    ![CustomCostTable Prop json 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/5ca04777-73cc-49d9-a766-910a17320153)
+      ![CustomCostTable Prop json 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/5ca04777-73cc-49d9-a766-910a17320153)
     - ctrtYmd : 사업시작일자 ex)“2024-01-11” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
     - stbleEndYmd : 경비사용종료일자 ex)”2024-05-12” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
     - prjctId : 해당 프로젝트의 id값 string
@@ -285,19 +306,6 @@
      ![CustomEditTable Prop masterDetail](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/14108874-9feb-4d8f-87d7-6ddd098e4994)
      * doublePk: pk가 2개인 경우 필요한 props
 
-+ [세로형 테이블_CustomHorizontalTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomHorizontalTable.js)
-  
-  ![CustomHorizontalTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/6a1e5c9c-3500-4f32-99d0-da2c89604bea)
 
-  세로로 데이터가 표출되는 테이블. 4열 구조(header : data, header: data)
-
-  Props - ({ headers, column })
-  - Headers : Header에 대한 정보를 담는다. Array-object구조 \[ { },{ } \]
-
-  ![CustomHorizontalTable Headers](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4a765fe2-1865-4020-b2b9-c52d985f08e3)
-
-  - Column : 해당 해더에 대한 데이터의 정보를 담는다. object구조 { }
-
-  ![CustomHorizontalTable column](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e6ec5959-62c4-41f6-8630-ccd74c4f2b85)
 
 ## 버튼컴포넌트
