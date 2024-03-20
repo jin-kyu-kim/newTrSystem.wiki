@@ -45,13 +45,13 @@
     코드값을 물고있어서 CODE_VALUE 쌍으로 이루어져 값 선택시 VALUE를 RETURN해주는 컴포넌트
 
     Props - ({props, onSelect, label, placeholder, value, readOnly, required})
-    - props(map) : 컴포넌트에 들어갈 조회대상 테이블의 정보
-    - onSelect(function) : 선택 후 발생할 함수
-    - label (String) : 좌측에 붙는 라벨
-    - placeholder(String) : placeholder값
-    - value(object) : 값을 리턴해줄 곳
-    - readOnly(boolean) : readOnly 여부
-    - required (boolean) : 필수값 여부
+    * props(map) : 컴포넌트에 들어갈 조회대상 테이블의 정보
+    * onSelect(function) : 선택 후 발생할 함수
+    * label (String) : 좌측에 붙는 라벨
+    * placeholder(String) : placeholder값
+    * value(object) : 값을 리턴해줄 곳
+    * readOnly(boolean) : readOnly 여부
+    * required (boolean) : 필수값 여부
 
   + [콤보박스_CustomCdComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomCdComboBox.js)
 
@@ -61,15 +61,15 @@
     사전에 정해진 코드값을 파라미터로 넘길 시 해당 코드에 대한 VALUE를 선택지로 넘겨주고, 값 선택시 코드를 RETURN해주는 컴포넌트
 
     Props - ({ param, placeholderText, onSelect, name, value, readOnly, between, label, required, showClearValue })
-    - param (String) : 컴포넌트에 들어갈 조회대상 테이블의 정보
-    - placeholderText(String) : placeholder값
-    - onSelect(function) : 선택 후 발생할 함수
-    - name (String) : 콤보박스의 이름
-    - value (object) : 값을 리턴해줄 곳
-    - readOnly(boolean) : readOnly 여부
-    - between (boolean) : 코드값 between이 필요한 경우
-    - label (String) : 좌측에 붙는 라벨
-    - required (boolean) : 필수값 여부
+    * param (String) : 컴포넌트에 들어갈 조회대상 테이블의 정보
+    * placeholderText(String) : placeholder값
+    * onSelect(function) : 선택 후 발생할 함수
+    * name (String) : 콤보박스의 이름
+    * value (object) : 값을 리턴해줄 곳
+    * readOnly(boolean) : readOnly 여부
+    * between (boolean) : 코드값 between이 필요한 경우
+    * label (String) : 좌측에 붙는 라벨
+    * required (boolean) : 필수값 여부
   
   + [부서/이름/직급조회_CustomEmpComboBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomEmpComboBox.js)
 
@@ -78,14 +78,14 @@
     부서_이름_직급의 순서로 직원목록을 조회한다.
 
     Props – ({value, readOnly, onValueChange, useEventBoolean, showClearButton})
-    - Values : 화면에 표현될 데이터 현재는 valueExpr="empId" 으로 고정되어 있음으로 value도 empId만 적용가능함.
-    - readOnly(Boolean) : readOnly 적용여부
-    - onValueChange : 값이 변경될 때 발생하는 함수
-      - return : 선택값이 있으면 선택값으로 리턴하며, 초기화버튼 사용 시 빈 값 전달
+    * Values : 화면에 표현될 데이터 현재는 valueExpr="empId" 으로 고정되어 있음으로 value도 empId만 적용가능함.
+    * readOnly(Boolean) : readOnly 적용여부
+    * onValueChange : 값이 변경될 때 발생하는 함수
+      * return : 선택값이 있으면 선택값으로 리턴하며, 초기화버튼 사용 시 빈 값 전달
 
        ![CustomEmpComboBox prop onValueChange return](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/39b6b831-7492-45c6-b514-306fcbfce714)
-    - useEventBoolean(Boolean) : onValueChange 함수 실행여부
-    - showClearButton(Boolean) : 초기화버튼 사용여부
+    * useEventBoolean(Boolean) : onValueChange 함수 실행여부
+    * showClearButton(Boolean) : 초기화버튼 사용여부
 
 ## DATEBOX 컴포넌트
   + [날짜기한선택_CustomDateRangeBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomDateRangeBox.js)
@@ -95,8 +95,8 @@
     날짜의 시작일자와 종료일자를 return해주는 컴포넌트 
 
     Props - ({ onStartDateChange, onEndDateChange })
-    - onStartDateChange(function) : 시작일자 선택시 호출될 함수
-    - onEndDateChange (function) : 종료일자 선택시 호출될 함수
+    * onStartDateChange(function) : 시작일자 선택시 호출될 함수
+    * onEndDateChange (function) : 종료일자 선택시 호출될 함수
 ## INPUT 컴포넌트
   + [라벨_입력폼 CustomLabelValue](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomLabelValue.js)
 
@@ -106,16 +106,16 @@
 
     Props – ({props, onSelect, value, readOnly})
 
-    - Props(map)
-      - type : 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
-      - name : 입력폼 구분자로 key 값으로 사용
-      - label : 입력폼 구분자로 화면에 표출되는 값으로 사용
-      - required : true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
-      - placeholder : 데이터가 없을 때 입력창에 표출될 텍스트
-      - param : ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
-    - onSelect(function) : 입력폼 값을 선택/입력 후 발생할 함수
-    - value(String) : 변경되는 입력컴포넌트의 값
-    - readOnly(Boolean) : readOnly 여부를 true/false로 지정
+    * Props(map)
+      * type : 데이터를 입력할 폼 타입. Ex) TextBox, ComboBox, NumberBox, DateBox
+      * name : 입력폼 구분자로 key 값으로 사용
+      * label : 입력폼 구분자로 화면에 표출되는 값으로 사용
+      * required : true or false로 필수값 지정, 필수값 지정 시 유효값 체크하게 됨.
+      * placeholder : 데이터가 없을 때 입력창에 표출될 텍스트
+      * param : ComboBox로 타입을 지정시 ComboBox 데이터 표출위한 값
+    * onSelect(function) : 입력폼 값을 선택/입력 후 발생할 함수
+    * value(String) : 변경되는 입력컴포넌트의 값
+    * readOnly(Boolean) : readOnly 여부를 true/false로 지정
        ![CustomLabelValue 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/24391596-2da3-4c88-9304-9aabbd79933e)
 ## SELECTBOX 컴포넌트
 
@@ -156,19 +156,19 @@
 
     Props – ({values, headerToolbar, initialView, initCssValue, searchEvent})
 
-    - Values\[\] : 화면에 표현될 json 데이터
-      - \[title : calandar안에 표현될 데이터,  
+    * Values\[\] : 화면에 표현될 json 데이터
+      * \[title : calandar안에 표현될 데이터,  
               date : 데이터를 표현하고싶은 일자(YYYYMMDD)\]
 
-    - headerToolbar\[\] : 헤더에 표현될 버튼 리스트
-      - 항목 : \[left, center, right\] : \[prevYear, nextYear, title, prev, next\]
+    * headerToolbar\[\] : 헤더에 표현될 버튼 리스트
+      * 항목 : \[left, center, right\] : \[prevYear, nextYear, title, prev, next\]
 
         ![Calendar prop headerToolbar](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/49f134ac-7574-4025-a446-5ab2bce1f923)
-    - initialView\[\] : 화면 최초 로드 시 보여질 calendar 유형  (리스트, 일별, 주별, 월별)
-    - initCssValue(string) : FullCalendar css 변경 희망 시 해당 컴포넌트를 묶을  
+    * initialView\[\] : 화면 최초 로드 시 보여질 calendar 유형  (리스트, 일별, 주별, 월별)
+    * initCssValue(string) : FullCalendar css 변경 희망 시 해당 컴포넌트를 묶을  
         &lt;div&gt; 태그의 className 해당값 설정 후 css 파일에 원하는 코드 추가필요 [참조](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/Calendar.css)
-    - searchEvent\[\] : 이동하고 싶은 년월
-    - 필수항목 : searchDate(MM), searchYear(YYYY)
+    * searchEvent\[\] : 이동하고 싶은 년월
+    * 필수항목 : searchDate(MM), searchYear(YYYY)
 
    + [스케줄러(회의실)_CustomScheduler](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomScheduler.js) 
 
@@ -176,16 +176,16 @@
      일정을 스케줄의 형태로 관리한다.
      
      Props – ({mtgRoomList, mtgRoomRsvtAtdrnList, mtgCodeList, empList})
-     - mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList\] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합배열으로 통합 해야함.
-     - mtgRoomList \[\] : 일정표현에 사용될 데이터
-       - \[text: 일정표시내용,  
+     * mtgRoomList¸ mtgRoomRsvtAtdrnList, mtgCodeList, empList\] 해당 props는 단순 코드값 및 목록 데이터로 추후 업데이트 필요시 복합배열으로 통합 해야함.
+     * mtgRoomList \[\] : 일정표현에 사용될 데이터
+       * \[text: 일정표시내용,  
         startDate : 일정 시작일자,  
         endDate : 일정 종료일자\]
 
          ![CustomScheduler Prop mtgRoomList](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/0a624632-99a3-4613-b71c-178aa58fb54a)
-     - mtgRoomRsvtAtdrnList \[\] : 상세입력화면 표현에 사용될 회의참석자 데이터
-     - mtgCodeList \[\] : 상세입력화면 표현에 사용될 회의실코드 데이터
-     - empList \[\] : 상세입력화면 표현에 사용될 직원목록 데이터
+     * mtgRoomRsvtAtdrnList \[\] : 상세입력화면 표현에 사용될 회의참석자 데이터
+     * mtgCodeList \[\] : 상세입력화면 표현에 사용될 회의실코드 데이터
+     * empList \[\] : 상세입력화면 표현에 사용될 직원목록 데이터
   
   + [HTML 편집기_HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/HtmlEditBox.js)
     ![HtmlEditBox](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/97e6963d-ff4e-4cb8-92a6-81c3391bb86a)
@@ -206,17 +206,17 @@
     그리드 형식의 기본 조회용 테이블
 
     Props – ({keyColumn, pageSize, columns, values, onRowDblClick, paging, summary, summaryColumn, onClick, wordWrap, onRowClick})
-    - keyColumn(String): 테이블의 기준이 되는 컬럼명(Key값)
-    - pageSize(int): 페이징 시 테이지 로우 수
-    - columns(array): 테이블 헤더에 해당하는 컬럼항목들 배열
-    - values(array): DataGrid 테이블애 표출되는 값
-    - onRowDblClick(function): 테이블 row 더블 클릭 시 호출되는 함수
-    - paging(booblean): 페이징 여부
-    - summary(Boolean): 데이터 통계성 사용 여부
-    - summaryColumn(array): 데이터 통계성을 낼 컬럼항목들 배열
-    - onClick(function): 버튼 랜더링으로 생성된 버튼을 클릭 시 호출되는 함수
-    - wordWrap(function): DataGrid의 wordWrapEnabled 속성(컬럼의 Width보다 데이터가 길 경우 자동으로 줄바꿈) 사용 여부
-    - onRowClick(function) 테이블 row 클릭 시 호출되는 함수:
+    * keyColumn(String): 테이블의 기준이 되는 컬럼명(Key값)
+    * pageSize(int): 페이징 시 테이지 로우 수
+    * columns(array): 테이블 헤더에 해당하는 컬럼항목들 배열
+    * values(array): DataGrid 테이블애 표출되는 값
+    * onRowDblClick(function): 테이블 row 더블 클릭 시 호출되는 함수
+    * paging(booblean): 페이징 여부
+    * summary(Boolean): 데이터 통계성 사용 여부
+    * summaryColumn(array): 데이터 통계성을 낼 컬럼항목들 배열
+    * onClick(function): 버튼 랜더링으로 생성된 버튼을 클릭 시 호출되는 함수
+    * wordWrap(function): DataGrid의 wordWrapEnabled 속성(컬럼의 Width보다 데이터가 길 경우 자동으로 줄바꿈) 사용 여부
+    * onRowClick(function) 테이블 row 클릭 시 호출되는 함수:
     ![CustomTable prop 1](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/5517ae52-938f-4624-9788-9e705d1f215c)
     ![CustomTable prop 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/a4973031-21d0-4371-854c-f215a86a5275)
 
@@ -227,8 +227,8 @@
     가로로 생성되는 형식의 조회용 테이블
 
     Props – ({header, column})
-   - header(array): 테이블의 헤더에 해당하는 컬럼
-   - column: DataGrid 화면에 표출되는 값
+   * header(array): 테이블의 헤더에 해당하는 컬럼
+   * column: DataGrid 화면에 표출되는 값
 
      <img width="425" alt="CustombudgetTable prop" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/60046335-8f57-4ba7-a5c3-665722fb6ed0">
 
@@ -239,11 +239,11 @@
   세로로 데이터가 표출되는 테이블. 4열 구조(header : data, header: data)
 
   Props - ({ headers, column })
-  - Headers : Header에 대한 정보를 담는다. Array-object구조 \[ { },{ } \]
+  * Headers : Header에 대한 정보를 담는다. Array-object구조 \[ { },{ } \]
 
     ![CustomHorizontalTable Headers](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/4a765fe2-1865-4020-b2b9-c52d985f08e3)
 
-  - Column : 해당 해더에 대한 데이터의 정보를 담는다. object구조 { }
+  * Column : 해당 해더에 대한 데이터의 정보를 담는다. object구조 { }
 
     ![CustomHorizontalTable column](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/e6ec5959-62c4-41f6-8630-ccd74c4f2b85)
 
@@ -271,25 +271,25 @@
 
     Props – ({columns, values, json, ctrtYmd, stbleEndYmd, prjctId, bgtMngOdrTobe,})
 
-    - columns : Datagrid의 고정 컬럼에 대한 정보
+    * columns : Datagrid의 고정 컬럼에 대한 정보
 
       ![CustomCostTable Prop columns](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/f8291fe1-2f6e-4e53-9947-87c91ce81364)
 
       ![CustomCostTable Prop columns2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/be39afc9-d6af-41bb-9fa6-fd4f98ab8a13)
 
-    - values : Datagrid에 들어갈 정보 array-object \[{}\] 데이터가 온다.
+    * values : Datagrid에 들어갈 정보 array-object \[{}\] 데이터가 온다.
 
       ![CustomCostTable Prop values](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/46c3179e-28d5-4095-8002-dd0fe1d7c15f)
 
-    - json : 호출하는 부모창쪽의 json정보 테이블 및 팝업에 대한 정보가 들어있다.
+    * json : 호출하는 부모창쪽의 json정보 테이블 및 팝업에 대한 정보가 들어있다.
 
       ![CustomCostTable Prop json](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/fbd23aba-a291-44ec-b4ea-82bd761f2c95)
 
       ![CustomCostTable Prop json 2](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/5ca04777-73cc-49d9-a766-910a17320153)
-    - ctrtYmd : 사업시작일자 ex)“2024-01-11” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
-    - stbleEndYmd : 경비사용종료일자 ex)”2024-05-12” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
-    - prjctId : 해당 프로젝트의 id값 string
-    - bgtMngOdrTobe : 해당프로그램의 tobe차수 string
+    * ctrtYmd : 사업시작일자 ex)“2024-01-11” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
+    * stbleEndYmd : 경비사용종료일자 ex)”2024-05-12” (사업시작일자와 경비사용종료일자로 컬럼 열의 개수를 유동적으로 그려낸다. )
+    * prjctId : 해당 프로젝트의 id값 string
+    * bgtMngOdrTobe : 해당프로그램의 tobe차수 string
 
 + [편집용 목록테이블_CustomEditTable](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/CustomEditTable.js)
     ![CustomEditTable](https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/fe0ed12c-0027-45ba-8a95-40a3bfccb9ba)
