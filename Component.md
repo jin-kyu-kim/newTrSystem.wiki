@@ -305,3 +305,14 @@
      * setData : 입력된 내용을 담기 위한 setState
      * placeholder : 입력되기 전 보이는 placeholder
      * value : 수정을 위해 필요한 데이터
+
+  + [엑셀업로드_ExcelUpload](https://github.com/jin-kyu-kim/newTrSystem/blob/main/front/src/components/unit/ExcelUpload.js)
+  
+     <img width="191" alt="ExcelUpload" src="https://github.com/jin-kyu-kim/newTrSystem/assets/160567060/b329fcdc-5ad2-4eff-847f-016b264da005">
+     
+     Excel형식의 파일 (.xlsx, .xls, .csv)을 선택 후 업로드 버튼을 누르면 Json 형태로 변환해주는 컴포넌트
+
+     Props - ({excel, setExcel})
+
+      * excel: 생성된 Json을 담아줄 변수
+      * setExcel: 위 변수의 set 함수
